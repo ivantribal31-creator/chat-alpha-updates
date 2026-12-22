@@ -1,5 +1,5 @@
 {
-  "version": "4.0",
-  "notes": "Versión inicial con actualizador automático.",
+  "version": "4.1",
+  "notes": "El candado ahora respeta la opacidad del fondo.",
   "installer_url": "https://github.com/ivantribal31-creator/chat-alpha-updates/releases/latest/download/Instalar_ChatAlpha.exe"
 }
