@@ -1,5 +1,5 @@
 {
-  "version": "4.2",
-  "notes": "Moderación rápida (borrar, 1m, 10m, ban) y versión real desde el arranque.",
-  "installer_url": "https://github.com/ivantribal31-creator/chat-alpha-updates/releases/download/v4.2/Instalar_ChatAlpha_v4.2.exe"
+  "version": "4.3",
+  "notes": "Nuevo menú contextual premium al hacer clic derecho.",
+  "installer_url": "https://github.com/ivantribal31-creator/chat-alpha-updates/releases/download/v4.3/Instalar_ChatAlpha_v4.3.exe"
 }
